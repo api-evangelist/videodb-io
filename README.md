@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VideoDB is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://videodb.io/
+VideoDB provides video infrastructure for agents and devices, enabling upload, streaming, search, clipping, and memory of video content. It integrates with AI models like Claude and ChatGPT, offering visual intelligence capabilities for developers to build agents that can watch, analyze, and retrieve video moments. Hosted in the cloud or on‑prem, VideoDB supports scalable video processing, secure storage, and API‑first access for a wide range of applications.
+
+**Areas:** Video Intelligence · Video Search · Video Hosting · Cloud Video · Visual Memory
+
+## VideoDB on APIs.io
+
+Everything profiled for VideoDB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/videodb-io/](https://apis.io/providers/videodb-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (25)
+
+- [VideoDB AI Generation API](https://apis.io/apis/videodb-io/videodb-io-ai-generation-api/) — AI-powered content generation
+- [VideoDB Assets API](https://apis.io/apis/videodb-io/videodb-io-assets-api/) — Cross-collection asset listing
+- [VideoDB Async Response API](https://apis.io/apis/videodb-io/videodb-io-async-response-api/) — The Async Response API from VideoDB, for async response.
+- [VideoDB Audio API](https://apis.io/apis/videodb-io/videodb-io-audio-api/) — Audio management operations
+- [VideoDB Authentication API](https://apis.io/apis/videodb-io/videodb-io-authentication-api/) — User authentication and API key management
+- [VideoDB Billing API](https://apis.io/apis/videodb-io/videodb-io-billing-api/) — Billing and usage management
+- [VideoDB Capture API](https://apis.io/apis/videodb-io/videodb-io-capture-api/) — Capture session management for recording streams
+- [VideoDB Collection API](https://apis.io/apis/videodb-io/videodb-io-collection-api/) — The Collection API from VideoDB, for collection.
+- [VideoDB Collections API](https://apis.io/apis/videodb-io/videodb-io-collections-api/) — Collection management operations
+- [VideoDB Compile API](https://apis.io/apis/videodb-io/videodb-io-compile-api/) — The Compile API from VideoDB, for compile.
+- [VideoDB Download API](https://apis.io/apis/videodb-io/videodb-io-download-api/) — The Download API from VideoDB, for download.
+- [VideoDB Editor API](https://apis.io/apis/videodb-io/videodb-io-editor-api/) — Timeline editor operations
+- [VideoDB Image API](https://apis.io/apis/videodb-io/videodb-io-image-api/) — The Image API from VideoDB, for image.
+- [VideoDB Images API](https://apis.io/apis/videodb-io/videodb-io-images-api/) — Image management operations
+- [VideoDB Meeting API](https://apis.io/apis/videodb-io/videodb-io-meeting-api/) — Meeting recording and management
+- [VideoDB RT Stream API](https://apis.io/apis/videodb-io/videodb-io-rtstream-api/) — Real-time streaming operations
+- [VideoDB Search API](https://apis.io/apis/videodb-io/videodb-io-search-api/) — Content search and indexing
+- [VideoDB Timeline API](https://apis.io/apis/videodb-io/videodb-io-timeline-api/) — The Timeline API from VideoDB, for timeline.
+- [VideoDB Timeline V2 API](https://apis.io/apis/videodb-io/videodb-io-timeline-v2-api/) — The Timeline V2 API from VideoDB, for timeline v2.
+- [VideoDB Transcode API](https://apis.io/apis/videodb-io/videodb-io-transcode-api/) — Media transcoding operations
+- [VideoDB User API](https://apis.io/apis/videodb-io/videodb-io-user-api/) — The User API from VideoDB, for user.
+- [VideoDB Video API](https://apis.io/apis/videodb-io/videodb-io-video-api/) — The Video API from VideoDB, for video.
+- [VideoDB VideoDB Server API](https://apis.io/apis/videodb-io/videodb-io-videodb-server-api-api/) — The VideoDB Server API API from VideoDB, for videodb server api.
+- [VideoDB Videos API](https://apis.io/apis/videodb-io/videodb-io-videos-api/) — Video upload, processing, and management
+- [VideoDB Chat Completions API](https://apis.io/apis/videodb-io/videodb-io-chat-completions-api/) — The Chat Completions API from VideoDB, for chat completions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VideoDB Agentic Access](https://apis.io/agentic-access/videodb-io/videodb-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Videodb Io Context](https://apis.io/jsonld/videodb-io/videodb-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VideoDB API Rules](https://apis.io/rules/videodb-io/videodb-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VideoDB Authentication](https://apis.io/security/videodb-io/videodb-io-authentication/)
+- [VideoDB Domain Security](https://apis.io/security/videodb-io/videodb-io-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://videodb.io/)
+- [Documentation](https://docs.videodb.io/)
+- [Getting started](https://docs.videodb.io/pages/getting-started/quickstart)
+- [API reference](https://docs.videodb.io/api-reference/introduction)
+- [Pricing](https://videodb.io/pricing)
+- [Blog](https://videodb.io/blog)
+- [Security](https://videodb.io/legal/security)
+- [Terms of service](https://videodb.io/legal/terms)
+- [Privacy policy](https://videodb.io/legal/privacy)
+- [GitHub](https://github.com/video-db)
+
+## API Evangelist rating
+
+**Kin Score 51.9** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 56.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 25.5 |
+
+**Agent readiness 56.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/videodb-io/](https://apis.io/providers/videodb-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VideoDB: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/videodb-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
